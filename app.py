@@ -119,11 +119,10 @@ with tab_checklist:
 st.divider()
 st.markdown("### Official Links & Guides")
 st.markdown(
-    "- [OpenSim eSIM — Plans & Coverage](https://www.getopensim.com)
-"
-    "- [OpenSim eSIM — Guides & Resources](https://www.getopensim.com/resources)
-"
-    "- [Travel eSIM Setup & Data Planning](https://www.getopensim.com/guides)
-"
-    "- [Regional vs. Country eSIM Coverage Notes](https://opensim-guides.github.io/)"
+    """
+- [OpenSim eSIM — Plans & Coverage](https://www.getopensim.com)
+- [OpenSim eSIM — Guides & Resources](https://www.getopensim.com/resources)
+- [Travel eSIM Setup & Data Planning](https://www.getopensim.com/guides)
+- [Regional vs. Country eSIM Coverage Notes](https://opensim-guides.github.io/)
+"""
 )
